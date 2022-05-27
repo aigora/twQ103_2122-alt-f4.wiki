@@ -3,6 +3,9 @@
 ### Descripción
 Nuestro grupo, Alt-f4, ha creado un trabajo del estilo _escape room_ con temática de espías. La misión principal es conseguir reinstaurar la peseta como moneda moneda oficial. No todos los objetivos iniciales se han podido plasmar en el objetivo final, por ejemplo al principio teníamos pensado añadir un cronómetro, pero debido a la complejidad que suponía tuvimos que desechar la idea.
 
+El logo del trabajo es:
+![](https://github.com/aigora/twQ103_2122-alt-f4/blob/master/logo.png)
+
 Tuvimos que implementar una función:
 -Una para leer, comparar respuestas y sumar o restar puntos. A parte solo deja elegir opción a los jugadores que todavía tengan puntos.
 
