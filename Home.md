@@ -8,13 +8,13 @@ Tuvimos que implementar una función:
 
 
 El programa es fácil de entender, funciona de esta forma:
--Hay una struct que define a los jugadores (nombre, opción y puntos).
--Una función void que sirve para comparar cada respuesta con la respuesta correcta y suma o resta puntos.
-*El propio int main:
-    *Mediante la opción pedida en pantalla el programa se mete en uno de los 3 _case_.
-        *Case 1: sirve para empezar una partida nueva. Pide el numero de jugadores, los nombres y la dificultad. Se exponen las preguntas.
-        *Case 2: sirve para poder cargar una partida ya empezada.
-        *Case 3: muestra la temática del juego y los créditos por pantalla.
+- Hay una struct que define a los jugadores (nombre, opción y puntos).
+- Una función void que sirve para comparar cada respuesta con la respuesta correcta y suma o resta puntos.
+* El propio int main:
+    * Mediante la opción pedida en pantalla el programa se mete en uno de los 3 _case_.
+        * Case 1: sirve para empezar una partida nueva. Pide el numero de jugadores, los nombres y la dificultad. Se exponen las preguntas.
+        * Case 2: sirve para poder cargar una partida ya empezada.
+        * Case 3: muestra la temática del juego y los créditos por pantalla.
 
 La función más importante del programa es la que compara respuestas, en nuestro caso la llamamos **preguntas** y es una función tipo void. El código es el siguiente:
 ```
