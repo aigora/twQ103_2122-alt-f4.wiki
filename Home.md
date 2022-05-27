@@ -1,5 +1,6 @@
-# twQ103_2122-alt-f4 wiki
+# alt-f4 wiki
 
+### Descripción
 Nuestro grupo, Alt-f4, ha creado un trabajo del estilo _escape room_ con temática de espías. La misión principal es conseguir reinstaurar la peseta como moneda moneda oficial. No todos los objetivos iniciales se han podido plasmar en el objetivo final, por ejemplo al principio teníamos pensado añadir un cronómetro, pero debido a la complejidad que suponía tuvimos que desechar la idea.
 
 Tuvimos que implementar una función:
