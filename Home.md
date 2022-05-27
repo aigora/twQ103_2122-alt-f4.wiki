@@ -46,7 +46,7 @@ return;
 }
 ```
 Para pedir en el main la funcion utilizamos:
-'preguntas(2,njug,jugadores)' siendo 2 por ejemplo la opción correcta, njug el número de jugadores y jugadores el vector de estructuras.
+`preguntas(2,njug,jugadores)` siendo 2 por ejemplo la opción correcta, njug el número de jugadores y jugadores el vector de estructuras.
 Nos dimos cuenta que para pregunta tenía que haber una respuesta y que el número de puntos tendría que ir variando. Por eso la función tiene como parámetros el numero de jugadores, la respuesta correcta y la estructura de jugadores. Esta función devuelve el nombre de cada agente con sus puntos.
 
 En un fichero llamado _info_ se van guardando los jugadores con las puntuaciones. Esto sirve para a la hora de cargar partida retornar esa información, en caso de empezar una partida nueva se borra la información del documento y se escribe la de la partida que se esté jugando.
